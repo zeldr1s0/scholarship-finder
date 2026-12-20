@@ -20,7 +20,7 @@ async function runLiveSearch(nicheMode = false) {
   const hint = document.getElementById("normalizedInfo");
   const resultsDiv = document.getElementById("results");
 
-  if (SERPER_API_KEY === "PASTE_YOUR_SERPER_KEY_HERE" || !SERPER_API_KEY) {
+  if (SERPER_API_KEY === "fa08df03cf92f14c3a70a368c43f1455fbc46c78" || !SERPER_API_KEY) {
     resultsDiv.innerHTML = "<p><strong>Missing API Key:</strong> Open <code>script.js</code> and paste your Serper API key on line 1.</p>";
     return;
   }
