@@ -3,32 +3,78 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Scholarship Matcher</title>
+  <title>Global Scholarship Matcher</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
-    <h1>Scholarship Matcher</h1>
-    <p>Find international and local scholarships tailored to your profile.</p>
+    <h1>Global Scholarship Matcher</h1>
+    <p>Enter your profile, local grade, and activities to search global & hidden scholarships live.</p>
   </header>
 
   <main>
-    <section class="filters">
-      <select id="levelFilter">
-        <option value="all">All Education Levels</option>
-        <option value="Bachelor">Bachelor's (Licence)</option>
-        <option value="Master">Master's / PhD</option>
-        <option value="Exchange">Exchange / Youth Program</option>
-      </select>
+    <section class="profile-box">
+      <h2>Your Student Profile</h2>
+      <div class="form-grid">
+        <div>
+          <label>Where do you live? (Country / Region)</label>
+          <select id="userRegion">
+            <option value="Tunisia">Tunisia</option>
+            <option value="North Africa / Middle East">North Africa / Middle East</option>
+            <option value="Sub-Saharan Africa">Sub-Saharan Africa</option>
+            <option value="Europe">Europe</option>
+            <option value="Asia">Asia</option>
+            <option value="Americas">North / South America</option>
+          </select>
+        </div>
 
-      <select id="regionFilter">
-        <option value="all">All Destinations</option>
-        <option value="USA">United States</option>
-        <option value="Europe">Europe</option>
-        <option value="Asia">Asia / Middle East</option>
-      </select>
+        <div>
+          <label>Education Level</label>
+          <select id="levelFilter">
+            <option value="all">Any Level</option>
+            <option value="High School">High School / Exchange</option>
+            <option value="Bachelor">Bachelor's (Licence)</option>
+            <option value="Master">Master's / PhD</option>
+          </select>
+        </div>
 
-      <input type="text" id="searchInput" placeholder="Search by keyword (e.g., nursing, tech, leadership)..." />
+        <div>
+          <label>Your Country's Grading System</label>
+          <select id="gradeScale">
+            <option value="20">Out of 20 (Tunisia, France, Maghreb)</option>
+            <option value="4">4.0 GPA Scale (USA, Canada)</option>
+            <option value="100">Percentage (0 - 100%)</option>
+            <option value="5">5.0 Scale (5 = Highest)</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Your Grade / Average</label>
+          <input type="number" id="userGrade" step="0.01" placeholder="e.g., 14.5 or 3.6 or 85" />
+        </div>
+
+        <div>
+          <label>Field of Study / Keyword</label>
+          <input type="text" id="fieldInput" placeholder="e.g., nursing, computer science, leadership..." />
+        </div>
+
+        <div>
+          <label>Your Activities & Strengths</label>
+          <select id="activityFilter">
+            <option value="none">No major activities yet</option>
+            <option value="volunteering">Volunteering & Community Service</option>
+            <option value="leadership">Club Leadership / Youth Programs</option>
+            <option value="research">Research / Competitions / Projects</option>
+            <option value="sports arts">Sports / Arts / Cultural</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="matchBtn" class="btn primary">Search Live Scholarships</button>
+        <button id="nicheBtn" class="btn secondary">Search Forgotten / Niche Grants</button>
+      </div>
+      <p id="normalizedInfo" class="hint"></p>
     </section>
 
     <section id="results" class="grid"></section>
@@ -37,5 +83,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-
-
