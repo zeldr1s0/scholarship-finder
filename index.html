@@ -1,1 +1,41 @@
-index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scholarship Matcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Scholarship Matcher</h1>
+    <p>Find international and local scholarships tailored to your profile.</p>
+  </header>
+
+  <main>
+    <section class="filters">
+      <select id="levelFilter">
+        <option value="all">All Education Levels</option>
+        <option value="Bachelor">Bachelor's (Licence)</option>
+        <option value="Master">Master's / PhD</option>
+        <option value="Exchange">Exchange / Youth Program</option>
+      </select>
+
+      <select id="regionFilter">
+        <option value="all">All Destinations</option>
+        <option value="USA">United States</option>
+        <option value="Europe">Europe</option>
+        <option value="Asia">Asia / Middle East</option>
+      </select>
+
+      <input type="text" id="searchInput" placeholder="Search by keyword (e.g., nursing, tech, leadership)..." />
+    </section>
+
+    <section id="results" class="grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
